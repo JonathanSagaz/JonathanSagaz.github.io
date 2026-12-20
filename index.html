@@ -71,8 +71,9 @@
   .cv{font:600 14px/1 var(--sans);padding:10px 15px;border-radius:6px;background:var(--ink);color:#fff;text-decoration:none;white-space:nowrap}
   .cv:hover{background:var(--teal)}
   .lang{display:flex;border:1px solid #AEB6AB;border-radius:6px;overflow:hidden}
-  .lang button{font:600 13px/1 var(--sans);padding:9px 11px;border:0;background:var(--sheet);color:var(--muted);cursor:pointer}
+  .lang button{display:inline-flex;align-items:center;gap:6px;font:600 13px/1 var(--sans);padding:8px 11px;border:0;background:var(--sheet);color:var(--muted);cursor:pointer}
   .lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+  .flag{width:18px;height:13px;flex:none;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
 
   /* folha */
   .sheet{max-width:1040px;margin:28px auto 64px;background:var(--sheet);box-shadow:0 1px 2px rgba(28,32,34,.08),0 12px 40px rgba(28,32,34,.10);padding:72px 80px 64px}
@@ -166,8 +167,8 @@
       <a href="#contato">Contato</a>
     </nav>
     <div class="lang" role="group" aria-label="Idioma">
-      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="pt" aria-pressed="true" title="Português"><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" rx="2" fill="#009B3A"/><path d="M10 2 18 7 10 12 2 7z" fill="#FEDF00"/><circle cx="10" cy="7" r="3" fill="#002776"/></svg>PT</button>
+      <button type="button" data-lang="en" aria-pressed="false" title="English"><svg class="flag" viewBox="0 0 20 14" aria-hidden="true"><clipPath id="fr"><rect width="20" height="14" rx="2"/></clipPath><g clip-path="url(#fr)"><rect width="20" height="14" fill="#fff"/><rect y="0" width="20" height="1.08" fill="#B22234"/><rect y="2" width="20" height="1.08" fill="#B22234"/><rect y="4" width="20" height="1.08" fill="#B22234"/><rect y="6" width="20" height="1.08" fill="#B22234"/><rect y="8" width="20" height="1.08" fill="#B22234"/><rect y="10" width="20" height="1.08" fill="#B22234"/><rect y="12" width="20" height="1.08" fill="#B22234"/><rect width="9" height="7.5" fill="#3C3B6E"/></g></svg>EN</button>
     </div>
     <a class="cv" href="curriculo-jonathan-sagaz.pdf" download data-track="curriculo_download">Baixar currículo</a>
   </div>
@@ -342,7 +343,6 @@
       <a class="btn" href="mailto:jonathan.sagaz@live.com" data-track="contato" data-canal="email">Enviar e-mail</a>
       <a class="btn" href="curriculo-jonathan-sagaz.pdf" download data-track="curriculo_download">Baixar currículo (PDF)</a>
     </div>
-    <p class="foot">Esta página foi construída por mim, com IA.</p>
   </section>
 
 </main>
@@ -424,7 +424,7 @@
  "Chamar no WhatsApp": "Message on WhatsApp",
  "Enviar e-mail": "Send an email",
  "Baixar currículo (PDF)": "Download CV (PDF, Portuguese)",
- "Esta página foi construída por mim, com IA.": "I built this page myself, with AI."
+
 };
   const META = {
     pt: { title: document.title, desc: document.querySelector('meta[name=description]').content },
