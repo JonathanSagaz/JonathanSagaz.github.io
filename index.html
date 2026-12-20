@@ -17,7 +17,8 @@
   (a parte antes de .goatcounter.com, ex.: para jonathan.goatcounter.com use 'jonathan').
   Visitas são contadas automaticamente. Cliques importantes viram eventos:
   curriculo_download, contato-whatsapp, contato-email, contato-linkedin,
-  contato-github, projeto_clique-afiliados, idioma_trocado-en / -pt.
+  contato-github, projeto_clique-afiliados, idioma_trocado-en / -pt,
+  detalhes_aberto-gendo / -b8one / -geekhunter / -ionics.
 ===================================================================== -->
 <script>
   const GOATCOUNTER_CODE = ''; // ex.: 'jonathan'
@@ -94,6 +95,7 @@
   h2{font:800 30px/1.1 var(--sans);letter-spacing:-.015em;margin:0 0 8px}
   .lead{color:var(--muted);margin:0 0 30px;max-width:62ch}
 
+
   /* projetos: folhas de spec */
   .case{border:1px solid var(--rule);border-radius:6px;margin:0 0 22px;overflow:hidden}
   .case header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding:20px 24px;border-bottom:1px solid var(--rule);background:#FBFBF8}
@@ -126,6 +128,34 @@
   .job h3 a:hover{text-decoration-color:var(--teal)}
   .job p{margin:4px 0 0}
   .note{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font:500 13.5px/1.3 var(--sans);background:#FBFBF8;border:1px solid var(--rule);border-left:3px solid var(--note-edge);border-radius:4px;padding:6px 10px}
+
+
+  /* detalhes da experiência */
+  .more{margin-top:10px}
+  .more summary{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font:600 14px/1 var(--sans);color:var(--teal);list-style:none;padding:6px 0}
+  .more summary::-webkit-details-marker{display:none}
+  .more summary::before{content:"";width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
+  .more[open] summary::before{transform:rotate(45deg)}
+  .more-body{margin-top:8px;padding:14px 18px;background:#FBFBF8;border:1px solid var(--rule);border-radius:6px}
+  .more-body p{margin:0 0 8px}
+  .more-body .ctx{color:var(--muted);font-style:italic}
+  .more-body ul{margin:0 0 6px;padding-left:20px}
+  .more-body li{margin:0 0 6px;font-size:16px}
+  .more-body li strong{font:700 15px/1 var(--sans)}
+  .role-sub{font:700 15px/1.3 var(--sans);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:10px 0 4px!important}
+  .role-sub:first-child{margin-top:0!important}
+  .more-body .see{margin:10px 0 0;font-size:15.5px;color:var(--muted)}
+  .role-sub span{font-weight:400;color:var(--muted);font-size:13.5px}
+
+
+
+  /* clientes por experiência */
+  .clients{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin-top:10px}
+  .clients .lbl{font:600 13px/1 var(--sans);color:var(--muted)}
+  .clients ul{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+  .clients a,.clients li > span{display:inline-block;font:500 13.5px/1 var(--sans);color:var(--ink);text-decoration:none;padding:7px 11px;border:1px solid var(--rule);border-radius:999px;background:#FBFBF8}
+  .clients a:hover{border-color:var(--teal);color:var(--teal)}
+  .clients + .note{margin-top:12px}
 
   /* competências */
   .kit{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
@@ -189,6 +219,7 @@
     </ul>
   </header>
 
+
   <section id="projetos" aria-labelledby="t-proj">
     <h2 id="t-proj">Projetos que construí</h2>
     <p class="lead">Concebidos e desenvolvidos por mim com vibe coding. Cada um nasceu de um problema do negócio e hoje roda na operação da Gendo.</p>
@@ -239,33 +270,6 @@
     </article>
   </section>
 
-  <section aria-labelledby="t-prod">
-    <h2 id="t-prod">Produtos que conduzo na Gendo</h2>
-    <p class="lead">Do discovery ao acompanhamento depois do lançamento, numa plataforma SaaS B2B com mais de 8.300 estabelecimentos ativos.</p>
-    <div class="prods">
-      <div>
-        <h3>Gendo Neo</h3>
-        <p class="lever">Nova plataforma</p>
-        <p>Substitui o sistema legado por infraestrutura e segurança e prepara a operação fora do Brasil. Testes A/B de onboarding e precificação para México e Espanha.</p>
-      </div>
-      <div>
-        <h3>Gendo Pay</h3>
-        <p class="lever">Monetização</p>
-        <p>Pagamentos integrados via PIX e cartão: uma nova fonte de receita e um diferencial competitivo.</p>
-      </div>
-      <div>
-        <h3>Gendo Zap</h3>
-        <p class="lever">Monetização</p>
-        <p>Automações via WhatsApp, monetizadas com add-ons e pacotes.</p>
-      </div>
-      <div>
-        <h3>GAIA</h3>
-        <p class="lever">IA no produto</p>
-        <p>A inteligência artificial embarcada na plataforma.</p>
-      </div>
-    </div>
-  </section>
-
   <section id="trajetoria" aria-labelledby="t-traj">
     <h2 id="t-traj">Trajetória</h2>
     <p class="lead">Vender, reter e então construir o produto: cada etapa trouxe uma perspectiva nova.</p>
@@ -275,6 +279,20 @@
       <div>
         <h3><a href="https://www.gendo.com.br/" target="_blank" rel="noopener">Gendo</a>, Product Manager</h3>
         <p>Portfólio de produtos em SaaS B2B e sistemas internos construídos com IA.</p>
+        <details class="more">
+          <summary>Ver detalhes</summary>
+          <div class="more-body">
+            <p class="ctx">SaaS B2B de gestão para salões, barbearias e clínicas, com mais de 8.300 estabelecimentos ativos.</p>
+            <p>Conduzo a evolução de um portfólio de produtos: roadmap com base em dados, discovery contínuo, requisitos com engenharia e design, e métricas de conversão, ativação e retenção depois do lançamento.</p>
+            <ul>
+              <li><strong>Gendo Neo.</strong> Atuo na construção da nova plataforma que substitui o sistema legado e prepara a operação fora do Brasil. Conduzi testes A/B de onboarding e a precificação para México e Espanha.</li>
+              <li><strong>Gendo Pay.</strong> Participei da implementação e da evolução dos pagamentos integrados (PIX e cartão), que criaram uma nova fonte de receita e um diferencial competitivo.</li>
+              <li><strong>Gendo Zap e GAIA.</strong> Apoiei a estratégia e o desenvolvimento das automações via WhatsApp, monetizadas com add-ons e pacotes, e da IA embarcada no produto.</li>
+              <li><strong>IA no dia a dia.</strong> Mantenho sistemas internos, como o Gendo Docs, e uso agentes de IA conectados ao PostHog, ao Pipedrive e ao BigQuery para análise de dados.</li>
+            </ul>
+            <p class="see">Os sistemas que construí na Gendo (Gendo CS, Afiliados e Hub de Influenciadores) estão em <a href="#projetos">Projetos</a>.</p>
+          </div>
+        </details>
       </div>
     </div>
     <div class="job">
@@ -282,6 +300,18 @@
       <div>
         <h3><a href="https://www.b8one.com/" target="_blank" rel="noopener">b8one</a>, Product Owner</h3>
         <p>Produtos de e-commerce para vários clientes, incluindo a loja da Acer na Black Friday.</p>
+        <div class="clients"><span class="lbl">Clientes atendidos</span><ul><li><a href="https://br-store.acer.com/" target="_blank" rel="noopener">Acer Store</a></li><li><a href="https://www.balaroti.com.br/" target="_blank" rel="noopener">Balaroti</a></li><li><a href="https://santahelena.com/loja/" target="_blank" rel="noopener">Santa Helena</a></li><li><a href="https://efizi.com.br/" target="_blank" rel="noopener">Efizi</a></li><li><a href="https://www.lojalimppano.com.br/" target="_blank" rel="noopener">Limppano</a></li></ul></div>
+        <details class="more">
+          <summary>Ver detalhes</summary>
+          <div class="more-body">
+            <p class="ctx">Produtos digitais para e-commerce, atendendo vários clientes.</p>
+            <ul>
+              <li>Gestão de backlog para vários clientes, priorizando por impacto de negócio, UX e capacidade técnica, e controlando o consumo das horas contratadas.</li>
+              <li>Identifiquei oportunidades de upsell e pacotes adicionais, ampliando receita e escopo dos contratos.</li>
+              <li>Customizei a loja da Acer para a Black Friday, contribuindo para as metas comerciais da campanha.</li>
+            </ul>
+          </div>
+        </details>
       </div>
     </div>
     <div class="job">
@@ -289,7 +319,24 @@
       <div>
         <h3><a href="https://www.geekhunter.com.br/" target="_blank" rel="noopener">GeekHunter</a>, Customer Success e Produto</h3>
         <p>Como CSM, mais de 650 contratações tech, o maior volume histórico da empresa, e liderança do squad enterprise. Como APM, aquisição e conversão de leads.</p>
+        
+        <div class="clients"><span class="lbl">Clientes que atendi como CSM</span><ul><li><span>IBM</span></li><li><span>NTT Data</span></li><li><span>Amazon</span></li><li><span>Stefanini</span></li><li><span>Ame (Americanas)</span></li><li><span>C&amp;A</span></li><li><span>ClickBus</span></li><li><span>HostGator</span></li></ul></div>
         <span class="note">Promovido de Customer Success para Produto</span>
+        <details class="more">
+          <summary>Ver detalhes</summary>
+          <div class="more-body">
+            <p class="role-sub">Associate Product Manager <span>fev. a jun. 2022</span></p>
+            <ul>
+              <li>Squad de aquisição e conversão de leads, entre produto, marketing e comercial.</li>
+              <li>Implementei o fluxo de "Levantada de Mão", que melhorou a qualificação de leads inbound, e redesenhei o cadastro de empresas.</li>
+            </ul>
+            <p class="role-sub">Customer Success Manager <span>jun. 2018 a fev. 2022</span></p>
+            <ul>
+              <li>Mais de 650 contratações tech, o maior volume histórico de um CSM na empresa, numa carteira de mais de 160 empresas.</li>
+              <li>Liderei o squad enterprise e levei insights de uso, NPS e churn para o time de produto.</li>
+            </ul>
+          </div>
+        </details>
       </div>
     </div>
     <div class="job">
@@ -298,6 +345,15 @@
         <h3><a href="https://www.ionics.com.br/" target="_blank" rel="noopener">IONICS</a>, Pré-vendas e Inside Sales</h3>
         <p>Implantação do processo de pré-vendas, propostas e negociação para gestão de frotas.</p>
         <span class="note">Promovido de pré-vendas para vendas</span>
+        <details class="more">
+          <summary>Ver detalhes</summary>
+          <div class="more-body">
+            <p class="role-sub">Inside Sales <span>abr. 2017 a jun. 2018</span></p>
+            <ul><li>Propostas e negociação para gestão automatizada de frotas, com funil no Pipedrive.</li></ul>
+            <p class="role-sub">Pré-vendas (SDR) <span>ago. 2015 a abr. 2017</span></p>
+            <ul><li>Ajudei a implantar o processo de pré-vendas: prospecção, qualificação e agendamento para o time comercial.</li></ul>
+          </div>
+        </details>
       </div>
     </div>
   </section>
@@ -317,9 +373,9 @@
       <div>
         <h3>Dados e IA</h3>
         <ul>
-          <li>Product analytics (PostHog, BigQuery)</li>
+          <li>Product analytics</li>
           <li>Vibe coding (Lovable)</li>
-          <li>Prototipação com IA (Figma AI)</li>
+          <li>Prototipação com IA</li>
           <li>Agentes de IA (Claude, ChatGPT, MCP)</li>
         </ul>
       </div>
@@ -354,6 +410,15 @@
       if (el.dataset.canal) props.canal = el.dataset.canal;
       if (el.dataset.projeto) props.projeto = el.dataset.projeto;
       track(el.dataset.track, props);
+    });
+  });
+
+  // registra quais experiências os visitantes abrem
+  document.querySelectorAll('details.more').forEach(d => {
+    d.addEventListener('toggle', () => {
+      if (!d.open) return;
+      const empresa = (d.closest('.job').querySelector('h3 a')?.textContent || '').toLowerCase();
+      track('detalhes_aberto', { empresa });
     });
   });
 
@@ -414,7 +479,6 @@
  "Pricing e monetização": "Pricing and monetization",
  "Growth e testes A/B": "Growth and A/B testing",
  "Dados e IA": "Data and AI",
- "Prototipação com IA (Figma AI)": "AI prototyping (Figma AI)",
  "Agentes de IA (Claude, ChatGPT, MCP)": "AI agents (Claude, ChatGPT, MCP)",
  "Formação": "Education",
  "Análise e Desenvolvimento de Sistemas, Estácio (em andamento)": "Systems Analysis and Development, Estácio (in progress)",
@@ -424,7 +488,38 @@
  "Chamar no WhatsApp": "Message on WhatsApp",
  "Enviar e-mail": "Send an email",
  "Baixar currículo (PDF)": "Download CV (PDF, Portuguese)",
-
+ "Ver detalhes": "See details",
+ "SaaS B2B de gestão para salões, barbearias e clínicas, com mais de 8.300 estabelecimentos ativos.": "B2B SaaS for salons, barbershops and clinics, with over 8,300 active businesses.",
+ "Conduzo a evolução de um portfólio de produtos: roadmap com base em dados, discovery contínuo, requisitos com engenharia e design, e métricas de conversão, ativação e retenção depois do lançamento.": "I lead a product portfolio: data-driven roadmap, continuous discovery, requirements with engineering and design, and conversion, activation and retention metrics after launch.",
+ "Concebi e desenvolvi com vibe coding o sistema interno de Customer Success: integra billing, CRM e BI, calcula health score, organiza a carteira por risco e liga cada cliente a jornadas de ação, com NPS embarcado e banners in-app. Substituiu ferramentas pagas, com economia de mais de R$ 5 mil por mês.": "Designed and built with vibe coding the internal Customer Success system: it combines billing, CRM and BI data, calculates a health score, ranks the portfolio by risk and links each customer to action journeys, with in-product NPS and in-app banners. It replaced paid tools, saving over R$ 5k per month.",
+ "Criei e desenvolvi de ponta a ponta o programa de afiliados, um novo canal de aquisição por indicação, com comissão recorrente, painel do parceiro e pagamento via PIX. O canal já gera novas assinaturas.": "Created and built the affiliate program end to end, a new referral acquisition channel with recurring commission, a partner dashboard and payouts via PIX. The channel already brings in new subscriptions.",
+ "Atuo na construção da nova plataforma que substitui o sistema legado e prepara a operação fora do Brasil. Conduzi testes A/B de onboarding e a precificação para México e Espanha.": "I work on the new platform that replaces the legacy system and prepares operations outside Brazil. I ran onboarding A/B tests and pricing for Mexico and Spain.",
+ "Participei da implementação e da evolução dos pagamentos integrados (PIX e cartão), que criaram uma nova fonte de receita e um diferencial competitivo.": "Took part in launching and evolving integrated payments (PIX and card), which created a new revenue stream and a competitive edge.",
+ "Gendo Zap e GAIA.": "Gendo Zap and GAIA.",
+ "Apoiei a estratégia e o desenvolvimento das automações via WhatsApp, monetizadas com add-ons e pacotes, e da IA embarcada no produto.": "Supported the strategy and development of WhatsApp automations, monetized through add-ons and bundles, and of the AI built into the product.",
+ "Ferramentas internas.": "Internal tools.",
+ "Desenvolvi o hub de gestão de influenciadores (prospecção, cronograma, pagamentos e engajamento) e mantenho outros sistemas, como o Gendo Docs. Uso agentes de IA conectados ao PostHog, ao Pipedrive e ao BigQuery para análise de dados.": "Built the influencer management hub (prospecting, scheduling, payments and engagement) and maintain other systems such as Gendo Docs. I use AI agents connected to PostHog, Pipedrive and BigQuery for data analysis.",
+ "Produtos digitais para e-commerce, atendendo vários clientes.": "Digital e-commerce products for several clients.",
+ "Gestão de backlog para vários clientes, priorizando por impacto de negócio, UX e capacidade técnica, e controlando o consumo das horas contratadas.": "Managed backlogs for several clients, prioritizing by business impact, UX and technical capacity, and tracking contracted hours.",
+ "Identifiquei oportunidades de upsell e pacotes adicionais, ampliando receita e escopo dos contratos.": "Identified upsell and add-on opportunities, growing contract revenue and scope.",
+ "Customizei a loja da Acer para a Black Friday, contribuindo para as metas comerciais da campanha.": "Customized Acer's store for Black Friday, contributing to the campaign's sales goals.",
+ "fev. a jun. 2022": "Feb – Jun 2022",
+ "Squad de aquisição e conversão de leads, entre produto, marketing e comercial.": "Lead acquisition and conversion squad, between product, marketing and sales.",
+ "Implementei o fluxo de \"Levantada de Mão\", que melhorou a qualificação de leads inbound, e redesenhei o cadastro de empresas.": "Implemented the \"Raise Your Hand\" flow, which improved inbound lead qualification, and redesigned company sign-up.",
+ "jun. 2018 a fev. 2022": "Jun 2018 – Feb 2022",
+ "Liderei o squad enterprise e levei insights de uso, NPS e churn para o time de produto.": "Led the enterprise squad and brought usage, NPS and churn insights to the product team.",
+ "abr. 2017 a jun. 2018": "Apr 2017 – Jun 2018",
+ "Propostas e negociação para gestão automatizada de frotas, com funil no Pipedrive.": "Proposals and negotiation for automated fleet management, with the pipeline in Pipedrive.",
+ "Pré-vendas (SDR)": "Sales Development (SDR)",
+ "ago. 2015 a abr. 2017": "Aug 2015 – Apr 2017",
+ "Ajudei a implantar o processo de pré-vendas: prospecção, qualificação e agendamento para o time comercial.": "Helped set up the sales development process: prospecting, qualification and meeting booking for the sales team.",
+ "IA no dia a dia.": "AI day to day.",
+ "Mantenho sistemas internos, como o Gendo Docs, e uso agentes de IA conectados ao PostHog, ao Pipedrive e ao BigQuery para análise de dados.": "I maintain internal systems such as Gendo Docs and use AI agents connected to PostHog, Pipedrive and BigQuery for data analysis.",
+ "Os sistemas que construí na Gendo (Gendo CS, Afiliados e Hub de Influenciadores) estão em": "The systems I built at Gendo (Gendo CS, Affiliates and Influencer Hub) are in",
+ "Mais de 650 contratações tech, o maior volume histórico de um CSM na empresa, numa carteira de mais de 160 empresas.": "Over 650 tech hires, the highest volume for a CSM in the company's history, across a portfolio of 160+ companies.",
+ "Clientes atendidos": "Clients served",
+ "Clientes que atendi como CSM": "Clients I served as CSM",
+ "Prototipação com IA": "AI prototyping"
 };
   const META = {
     pt: { title: document.title, desc: document.querySelector('meta[name=description]').content },
