@@ -16,7 +16,7 @@
   Cole em GOATCOUNTER_CODE o código do seu site no GoatCounter
   (a parte antes de .goatcounter.com, ex.: para jonathan.goatcounter.com use 'jonathan').
   Visitas são contadas automaticamente. Cliques importantes viram eventos:
-  curriculo_download, contato-whatsapp, contato-email, contato-linkedin,
+  curriculo_download-pt / -en, contato-whatsapp, contato-email, contato-linkedin,
   contato-github, projeto_clique-afiliados, idioma_trocado-en / -pt,
   detalhes_aberto-gendo / -b8one / -geekhunter / -ionics.
 ===================================================================== -->
@@ -409,6 +409,7 @@
       const props = {};
       if (el.dataset.canal) props.canal = el.dataset.canal;
       if (el.dataset.projeto) props.projeto = el.dataset.projeto;
+      if (el.dataset.idioma) props.idioma = el.dataset.idioma;
       track(el.dataset.track, props);
     });
   });
@@ -487,7 +488,7 @@
  "Aberto a vagas de Product Manager, remotas ou híbridas em Florianópolis.": "Open to Product Manager roles, remote or hybrid in Florianópolis.",
  "Chamar no WhatsApp": "Message on WhatsApp",
  "Enviar e-mail": "Send an email",
- "Baixar currículo (PDF)": "Download CV (PDF, Portuguese)",
+ "Baixar currículo (PDF)": "Download CV (PDF)",
  "Ver detalhes": "See details",
  "SaaS B2B de gestão para salões, barbearias e clínicas, com mais de 8.300 estabelecimentos ativos.": "B2B SaaS for salons, barbershops and clinics, with over 8,300 active businesses.",
  "Conduzo a evolução de um portfólio de produtos: roadmap com base em dados, discovery contínuo, requisitos com engenharia e design, e métricas de conversão, ativação e retenção depois do lançamento.": "I lead a product portfolio: data-driven roadmap, continuous discovery, requirements with engineering and design, and conversion, activation and retention metrics after launch.",
@@ -541,6 +542,10 @@
     document.title = META[lang].title;
     document.querySelector('meta[name=description]').content = META[lang].desc;
     document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+    document.querySelectorAll('a[href^="curriculo-jonathan-sagaz"]').forEach(a => {
+      a.href = lang === 'en' ? 'curriculo-jonathan-sagaz-en.pdf' : 'curriculo-jonathan-sagaz.pdf';
+      a.dataset.idioma = lang;
+    });
     try { localStorage.setItem('lang', lang); } catch (e) {}
     if (fromUser) track('idioma_trocado', { idioma: lang });
   }
