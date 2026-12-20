@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jonathan Sagaz — Product Manager</title>
+<meta name="description" content="Portfólio de Jonathan Sagaz, Product Manager em B2B SaaS. Growth, monetização, retenção e sistemas construídos com IA.">
+<meta property="og:title" content="Jonathan Sagaz — Product Manager">
+<meta property="og:description" content="Product Manager em B2B SaaS que também constrói com IA.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,700&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<!-- ===================== ANALYTICS (GoatCounter) =====================
+  Cole em GOATCOUNTER_CODE o código do seu site no GoatCounter
+  (a parte antes de .goatcounter.com, ex.: para jonathan.goatcounter.com use 'jonathan').
+  Visitas são contadas automaticamente. Cliques importantes viram eventos:
+  curriculo_download, contato-whatsapp, contato-email, contato-linkedin,
+  contato-github, projeto_clique-afiliados, idioma_trocado-en / -pt.
+===================================================================== -->
+<script>
+  const GOATCOUNTER_CODE = ''; // ex.: 'jonathan'
+  if (GOATCOUNTER_CODE) {
+    const gc = document.createElement('script');
+    gc.async = true;
+    gc.src = 'https://gc.zgo.at/count.js';
+    gc.dataset.goatcounter = 'https://' + GOATCOUNTER_CODE + '.goatcounter.com/count';
+    document.head.appendChild(gc);
+  }
+  // registra cliques importantes como eventos no GoatCounter
+  function track(evento, props) {
+    try {
+      const extra = props ? Object.values(props).join('-') : '';
+      const nome = extra ? evento + '-' + extra : evento;
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: nome, title: nome, event: true });
+      }
+    } catch (e) {}
+  }
+</script> -->
+
+
+<style>
+  :root{
+    --desk:#D9DED6;
+    --sheet:#FFFFFF;
+    --ink:#1C2022;
+    --muted:#5C6467;
+    --rule:#D5D9D4;
+    --note:#FFF1B8;
+    --note-edge:#E9C94A;
+    --teal:#0E6B63;
+    --serif:"Newsreader", Georgia, serif;
+    --sans:"Schibsted Grotesk", system-ui, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:72px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--desk);color:var(--ink);font:400 17px/1.6 var(--serif);-webkit-font-smoothing:antialiased}
+  a{color:var(--teal);text-underline-offset:3px}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:3px}
+
+  /* barra */
+  .bar{position:sticky;top:0;z-index:5;background:rgba(217,222,214,.94);backdrop-filter:blur(6px);border-bottom:1px solid #C6CCC3}
+  .bar .in{max-width:1040px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:22px;font:500 15px/1 var(--sans);flex-wrap:wrap}
+  .bar .me{font-weight:800;margin-right:auto;color:var(--ink);text-decoration:none}
+  .bar nav{display:flex;gap:20px}
+  .bar nav a{color:var(--ink);text-decoration:none}
+  .bar nav a:hover{text-decoration:underline}
+  .cv{font:600 14px/1 var(--sans);padding:10px 15px;border-radius:6px;background:var(--ink);color:#fff;text-decoration:none;white-space:nowrap}
+  .cv:hover{background:var(--teal)}
+  .lang{display:flex;border:1px solid #AEB6AB;border-radius:6px;overflow:hidden}
+  .lang button{font:600 13px/1 var(--sans);padding:9px 11px;border:0;background:var(--sheet);color:var(--muted);cursor:pointer}
+  .lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+
+  /* folha */
+  .sheet{max-width:1040px;margin:28px auto 64px;background:var(--sheet);box-shadow:0 1px 2px rgba(28,32,34,.08),0 12px 40px rgba(28,32,34,.10);padding:72px 80px 64px}
+  .narrow{max-width:700px}
+
+  /* abertura */
+  h1{font:800 clamp(44px,6vw,72px)/1 var(--sans);letter-spacing:-.03em;margin:0}
+  .role{font:500 21px/1.35 var(--sans);margin:14px 0 22px}
+  .intro{font-size:20px;line-height:1.55;margin:0 0 26px}
+  .intro mark{background:linear-gradient(transparent 62%,var(--note) 62%);color:inherit;padding:0 2px}
+  .contact{font:400 15px/1.7 var(--sans);color:var(--muted);margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px 24px}
+  .contact li{display:inline-flex;align-items:center;gap:7px}
+  .contact a{color:var(--ink)}
+  .ic{width:16px;height:16px;flex:none;fill:none;stroke:var(--teal);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+  /* seções */
+  section{margin-top:72px}
+  h2{font:800 30px/1.1 var(--sans);letter-spacing:-.015em;margin:0 0 8px}
+  .lead{color:var(--muted);margin:0 0 30px;max-width:62ch}
+
+  /* projetos: folhas de spec */
+  .case{border:1px solid var(--rule);border-radius:6px;margin:0 0 22px;overflow:hidden}
+  .case header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding:20px 24px;border-bottom:1px solid var(--rule);background:#FBFBF8}
+  .case h3{font:800 23px/1.2 var(--sans);margin:0}
+  .case .meta{font:500 14px/1.4 var(--sans);color:var(--muted);display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .status{font:600 12.5px/1 var(--sans);color:#14532D;background:#DCFCE7;padding:5px 10px;border-radius:999px}
+  .case dl{margin:0;display:grid;grid-template-columns:150px 1fr}
+  .case dt,.case dd{margin:0;padding:15px 24px;border-bottom:1px solid var(--rule)}
+  .case dl > :nth-last-child(-n+2){border-bottom:0}
+  .case dt{font:600 14px/1.5 var(--sans);color:var(--muted)}
+  .case dd.res{font-weight:500}
+  .case dd.res mark{background:var(--note);padding:0 3px;color:inherit}
+  .case .go{font:600 14px/1 var(--sans)}
+
+  /* produtos */
+  .prods{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+  .prods div{padding:20px 24px;border-bottom:1px solid var(--rule)}
+  .prods div:nth-child(odd){border-right:1px solid var(--rule)}
+  .prods div:nth-last-child(-n+2){border-bottom:0}
+  .prods h3{font:700 18px/1.3 var(--sans);margin:0 0 2px}
+  .prods .lever{font:600 13px/1.4 var(--sans);color:var(--teal);margin:0 0 6px}
+  .prods p{margin:0;font-size:16px;color:#33393B}
+
+  /* trajetória */
+  .job{display:grid;grid-template-columns:180px 1fr;gap:6px 28px;padding:18px 0;border-top:1px solid var(--rule)}
+  .job:first-of-type{border-top:0}
+  .job .when{font:400 14px/1.5 var(--sans);color:var(--muted);padding-top:3px}
+  .job h3{font:700 19px/1.3 var(--sans);margin:0}
+  .job h3 a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:2px;text-underline-offset:4px}
+  .job h3 a:hover{text-decoration-color:var(--teal)}
+  .job p{margin:4px 0 0}
+  .note{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font:500 13.5px/1.3 var(--sans);background:#FBFBF8;border:1px solid var(--rule);border-left:3px solid var(--note-edge);border-radius:4px;padding:6px 10px}
+
+  /* competências */
+  .kit{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+  .kit h3{font:700 16px/1.3 var(--sans);margin:0 0 8px;color:var(--teal)}
+  .kit ul{margin:0;padding:0 0 0 18px}
+  .kit li{margin:0 0 5px}
+
+  /* contato */
+  .end{margin-top:80px;padding-top:40px;border-top:2px solid var(--ink)}
+  .end h2{font-size:clamp(30px,4vw,42px);max-width:18ch}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+  .btn{font:600 15px/1 var(--sans);padding:13px 18px;border-radius:6px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none}
+  .btn.primary{background:var(--ink);color:#fff}
+  .btn:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+  .foot{font:400 13px/1.5 var(--sans);color:var(--muted);margin-top:44px}
+
+  @media (max-width:820px){
+    .sheet{margin:0;padding:40px 22px 48px}
+    .bar nav{display:none}
+    .case dl{grid-template-columns:1fr}
+    .case dt{padding-bottom:0;border-bottom:0}
+    .prods{grid-template-columns:1fr}
+    .prods div{border-right:0!important}
+    .prods div:nth-last-child(2){border-bottom:1px solid var(--rule)}
+    .job{grid-template-columns:1fr;gap:2px}
+    .kit{grid-template-columns:1fr;gap:22px}
+    section{margin-top:56px}
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="in">
+    <a class="me" href="#topo">Jonathan Sagaz</a>
+    <nav aria-label="Seções">
+      <a href="#projetos">Projetos</a>
+      <a href="#trajetoria">Trajetória</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma">
+      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="cv" href="curriculo-jonathan-sagaz.pdf" download data-track="curriculo_download">Baixar currículo</a>
+  </div>
+</div>
+
+<main class="sheet" id="topo">
+
+  <header class="narrow">
+    <h1>Jonathan Sagaz</h1>
+    <p class="role">Product Manager em B2B SaaS. Growth e IA.</p>
+    <p class="intro">Mais de 4 anos em produto, depois de 7 em vendas e Customer Success. Hoje na Gendo, atuo em aquisição, monetização e retenção, e <mark>desenvolvo com IA as ferramentas que a operação usa todo dia</mark>.</p>
+    <ul class="contact">
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Florianópolis, SC (remoto ou híbrido)</li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg><a href="mailto:jonathan.sagaz@live.com" data-track="contato" data-canal="email">jonathan.sagaz@live.com</a></li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3h3l1.5 4.5-2 1.5a12 12 0 0 0 6 6l1.5-2 4.5 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3z"/></svg><a href="https://wa.me/5548996543988" target="_blank" rel="noopener" data-track="contato" data-canal="whatsapp">+55 48 99654-3988</a></li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16.5c.6-1.8 1.8-2.7 3.2-2.7s2.6.9 3.2 2.7M14.5 10h4M14.5 13.5h3"/></svg><a href="https://www.linkedin.com/in/jonathan-sagaz-9a0133b7/" target="_blank" rel="noopener" data-track="contato" data-canal="linkedin">LinkedIn</a></li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 7 3.5 12l5 5M15.5 7l5 5-5 5"/></svg><a href="https://github.com/JonathanSagaz" target="_blank" rel="noopener" data-track="contato" data-canal="github">GitHub</a></li>
+    </ul>
+  </header>
+
+  <section id="projetos" aria-labelledby="t-proj">
+    <h2 id="t-proj">Projetos que construí</h2>
+    <p class="lead">Concebidos e desenvolvidos por mim com vibe coding. Cada um nasceu de um problema do negócio e hoje roda na operação da Gendo.</p>
+
+    <article class="case">
+      <header>
+        <h3>Gendo CS</h3>
+        <div class="meta"><span class="status">Em produção</span>Plataforma interna de Customer Success</div>
+      </header>
+      <dl>
+        <dt>Problema</dt>
+        <dd>Retenção era um objetivo da empresa, mas o time de CS não enxergava quais clientes estavam em risco.</dd>
+        <dt>O que fiz</dt>
+        <dd>Integrei billing, CRM e BI num health score por cliente, com carteira por risco, jornadas de ação para o CS, NPS embarcado no produto e banners in-app. Da engenharia, pedi só o acesso aos dados.</dd>
+        <dt>Resultado</dt>
+        <dd class="res">Substituiu ferramentas pagas: <mark>economia de mais de R$ 5 mil por mês</mark>.</dd>
+      </dl>
+    </article>
+
+    <article class="case">
+      <header>
+        <h3>Gendo Afiliados</h3>
+        <div class="meta"><span class="status">Em produção</span><a class="go" href="https://afiliados.gendo.app/" target="_blank" rel="noopener" data-track="projeto_clique" data-projeto="afiliados">afiliados.gendo.app</a></div>
+      </header>
+      <dl>
+        <dt>Problema</dt>
+        <dd>Crescer a base de clientes chegando a negócios que ainda usam agenda de papel, difíceis de alcançar com mídia paga.</dd>
+        <dt>O que fiz</dt>
+        <dd>Criei de ponta a ponta o programa de indicação: comissão recorrente, link único do parceiro, painel com o caminho da indicação até a assinatura e pagamento via PIX.</dd>
+        <dt>Resultado</dt>
+        <dd class="res">Um novo canal de aquisição, que já gera assinaturas.</dd>
+      </dl>
+    </article>
+
+    <article class="case">
+      <header>
+        <h3>Hub de Influenciadores</h3>
+        <div class="meta"><span class="status">Em produção</span>Ferramenta interna de marketing</div>
+      </header>
+      <dl>
+        <dt>Problema</dt>
+        <dd>O marketing precisava acompanhar prospecção, conteúdos e pagamentos de influenciadores num só fluxo.</dd>
+        <dt>O que fiz</dt>
+        <dd>Um sistema único para prospecção, cronograma de posts, registro de pagamentos e engajamento das publicações.</dd>
+        <dt>Resultado</dt>
+        <dd class="res">Todo o ciclo dos influenciadores centralizado numa ferramenta interna.</dd>
+      </dl>
+    </article>
+  </section>
+
+  <section aria-labelledby="t-prod">
+    <h2 id="t-prod">Produtos que conduzo na Gendo</h2>
+    <p class="lead">Do discovery ao acompanhamento depois do lançamento, numa plataforma SaaS B2B com mais de 8.300 estabelecimentos ativos.</p>
+    <div class="prods">
+      <div>
+        <h3>Gendo Neo</h3>
+        <p class="lever">Nova plataforma</p>
+        <p>Substitui o sistema legado por infraestrutura e segurança e prepara a operação fora do Brasil. Testes A/B de onboarding e precificação para México e Espanha.</p>
+      </div>
+      <div>
+        <h3>Gendo Pay</h3>
+        <p class="lever">Monetização</p>
+        <p>Pagamentos integrados via PIX e cartão: uma nova fonte de receita e um diferencial competitivo.</p>
+      </div>
+      <div>
+        <h3>Gendo Zap</h3>
+        <p class="lever">Monetização</p>
+        <p>Automações via WhatsApp, monetizadas com add-ons e pacotes.</p>
+      </div>
+      <div>
+        <h3>GAIA</h3>
+        <p class="lever">IA no produto</p>
+        <p>A inteligência artificial embarcada na plataforma.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="trajetoria" aria-labelledby="t-traj">
+    <h2 id="t-traj">Trajetória</h2>
+    <p class="lead">Vender, reter e então construir o produto: cada etapa trouxe uma perspectiva nova.</p>
+
+    <div class="job">
+      <span class="when">jul. 2023 até hoje</span>
+      <div>
+        <h3><a href="https://www.gendo.com.br/" target="_blank" rel="noopener">Gendo</a>, Product Manager</h3>
+        <p>Portfólio de produtos em SaaS B2B e sistemas internos construídos com IA.</p>
+      </div>
+    </div>
+    <div class="job">
+      <span class="when">set. 2022 a jul. 2023</span>
+      <div>
+        <h3><a href="https://www.b8one.com/" target="_blank" rel="noopener">b8one</a>, Product Owner</h3>
+        <p>Produtos de e-commerce para vários clientes, incluindo a loja da Acer na Black Friday.</p>
+      </div>
+    </div>
+    <div class="job">
+      <span class="when">jun. 2018 a jun. 2022</span>
+      <div>
+        <h3><a href="https://www.geekhunter.com.br/" target="_blank" rel="noopener">GeekHunter</a>, Customer Success e Produto</h3>
+        <p>Como CSM, mais de 650 contratações tech, o maior volume histórico da empresa, e liderança do squad enterprise. Como APM, aquisição e conversão de leads.</p>
+        <span class="note">Promovido de Customer Success para Produto</span>
+      </div>
+    </div>
+    <div class="job">
+      <span class="when">ago. 2015 a jun. 2018</span>
+      <div>
+        <h3><a href="https://www.ionics.com.br/" target="_blank" rel="noopener">IONICS</a>, Pré-vendas e Inside Sales</h3>
+        <p>Implantação do processo de pré-vendas, propostas e negociação para gestão de frotas.</p>
+        <span class="note">Promovido de pré-vendas para vendas</span>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-kit">
+    <h2 id="t-kit">Como eu trabalho</h2>
+    <div class="kit">
+      <div>
+        <h3>Produto</h3>
+        <ul>
+          <li>Estratégia, discovery e roadmap</li>
+          <li>Pricing e monetização</li>
+          <li>Growth e testes A/B</li>
+          <li>Customer Success Ops</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Dados e IA</h3>
+        <ul>
+          <li>Product analytics (PostHog, BigQuery)</li>
+          <li>Vibe coding (Lovable)</li>
+          <li>Prototipação com IA (Figma AI)</li>
+          <li>Agentes de IA (Claude, ChatGPT, MCP)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Formação</h3>
+        <ul>
+          <li>Análise e Desenvolvimento de Sistemas, Estácio (em andamento)</li>
+          <li>PSPO, Scrum.org</li>
+          <li>Product Analytics, PM3</li>
+          <li>Inglês B2, espanhol A2</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="end" id="contato" aria-labelledby="t-ct">
+    <h2 id="t-ct">Vamos conversar sobre o seu produto?</h2>
+    <p class="lead">Aberto a vagas de Product Manager, remotas ou híbridas em Florianópolis.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://wa.me/5548996543988" target="_blank" rel="noopener" data-track="contato" data-canal="whatsapp">Chamar no WhatsApp</a>
+      <a class="btn" href="mailto:jonathan.sagaz@live.com" data-track="contato" data-canal="email">Enviar e-mail</a>
+      <a class="btn" href="curriculo-jonathan-sagaz.pdf" download data-track="curriculo_download">Baixar currículo (PDF)</a>
+    </div>
+    <p class="foot">Esta página foi construída por mim, com IA.</p>
+  </section>
+
+</main>
+
+<script>
+  document.querySelectorAll('[data-track]').forEach(el => {
+    el.addEventListener('click', () => {
+      const props = {};
+      if (el.dataset.canal) props.canal = el.dataset.canal;
+      if (el.dataset.projeto) props.projeto = el.dataset.projeto;
+      track(el.dataset.track, props);
+    });
+  });
+
+  // ===== idioma PT / EN =====
+  const EN = {
+ "Projetos": "Projects",
+ "Trajetória": "Career",
+ "Contato": "Contact",
+ "Baixar currículo": "Download CV",
+ "Product Manager em B2B SaaS. Growth e IA.": "Product Manager in B2B SaaS. Growth and AI.",
+ "Mais de 4 anos em produto, depois de 7 em vendas e Customer Success. Hoje na Gendo, atuo em aquisição, monetização e retenção, e": "4+ years in product, after 7 in sales and Customer Success. At Gendo I work on acquisition, monetization and retention, and",
+ "desenvolvo com IA as ferramentas que a operação usa todo dia": "I build with AI the tools the operation uses every day",
+ "Florianópolis, SC (remoto ou híbrido)": "Florianópolis, Brazil (remote or hybrid)",
+ "Projetos que construí": "Projects I built",
+ "Concebidos e desenvolvidos por mim com vibe coding. Cada um nasceu de um problema do negócio e hoje roda na operação da Gendo.": "Designed and built by me with vibe coding. Each one started from a business problem and now runs in Gendo's operation.",
+ "Em produção": "In production",
+ "Plataforma interna de Customer Success": "Internal Customer Success platform",
+ "Problema": "Problem",
+ "O que fiz": "What I did",
+ "Resultado": "Result",
+ "Retenção era um objetivo da empresa, mas o time de CS não enxergava quais clientes estavam em risco.": "Retention was a company goal, but the CS team couldn't see which customers were at risk.",
+ "Integrei billing, CRM e BI num health score por cliente, com carteira por risco, jornadas de ação para o CS, NPS embarcado no produto e banners in-app. Da engenharia, pedi só o acesso aos dados.": "I combined billing, CRM and BI data into a per-customer health score, with a risk-ranked portfolio, action journeys for CS, in-product NPS and in-app banners. From engineering, I only needed data access.",
+ "Substituiu ferramentas pagas:": "Replaced paid tools:",
+ "economia de mais de R$ 5 mil por mês": "saving over R$ 5k per month",
+ "Crescer a base de clientes chegando a negócios que ainda usam agenda de papel, difíceis de alcançar com mídia paga.": "Grow the customer base by reaching businesses that still use paper calendars and are hard to reach with paid media.",
+ "Criei de ponta a ponta o programa de indicação: comissão recorrente, link único do parceiro, painel com o caminho da indicação até a assinatura e pagamento via PIX.": "I built the referral program end to end: recurring commission, a unique partner link, a dashboard tracking each referral to subscription, and payouts via PIX.",
+ "Um novo canal de aquisição, que já gera assinaturas.": "A new acquisition channel that already brings in subscriptions.",
+ "Hub de Influenciadores": "Influencer Hub",
+ "Ferramenta interna de marketing": "Internal marketing tool",
+ "O marketing precisava acompanhar prospecção, conteúdos e pagamentos de influenciadores num só fluxo.": "Marketing needed to track influencer prospecting, content and payments in a single flow.",
+ "Um sistema único para prospecção, cronograma de posts, registro de pagamentos e engajamento das publicações.": "One system for prospecting, post scheduling, payment records and post engagement.",
+ "Todo o ciclo dos influenciadores centralizado numa ferramenta interna.": "The whole influencer cycle in one internal tool.",
+ "Produtos que conduzo na Gendo": "Products I lead at Gendo",
+ "Do discovery ao acompanhamento depois do lançamento, numa plataforma SaaS B2B com mais de 8.300 estabelecimentos ativos.": "From discovery to post-launch follow-up, on a B2B SaaS platform with over 8,300 active businesses.",
+ "Nova plataforma": "New platform",
+ "Substitui o sistema legado por infraestrutura e segurança e prepara a operação fora do Brasil. Testes A/B de onboarding e precificação para México e Espanha.": "Replaces the legacy system for infrastructure and security reasons and prepares operations outside Brazil. Onboarding A/B tests and pricing for Mexico and Spain.",
+ "Monetização": "Monetization",
+ "Pagamentos integrados via PIX e cartão: uma nova fonte de receita e um diferencial competitivo.": "Integrated payments via PIX and card: a new revenue stream and a competitive edge.",
+ "Automações via WhatsApp, monetizadas com add-ons e pacotes.": "WhatsApp automations, monetized through add-ons and bundles.",
+ "IA no produto": "AI in the product",
+ "A inteligência artificial embarcada na plataforma.": "The AI assistant built into the platform.",
+ "Vender, reter e então construir o produto: cada etapa trouxe uma perspectiva nova.": "Selling, retaining, then building the product: each step added a new perspective.",
+ "jul. 2023 até hoje": "Jul 2023 – present",
+ "Portfólio de produtos em SaaS B2B e sistemas internos construídos com IA.": "A B2B SaaS product portfolio and internal systems built with AI.",
+ "set. 2022 a jul. 2023": "Sep 2022 – Jul 2023",
+ "Produtos de e-commerce para vários clientes, incluindo a loja da Acer na Black Friday.": "E-commerce products for several clients, including Acer's Black Friday store.",
+ "jun. 2018 a jun. 2022": "Jun 2018 – Jun 2022",
+ ", Customer Success e Produto": ", Customer Success and Product",
+ "Como CSM, mais de 650 contratações tech, o maior volume histórico da empresa, e liderança do squad enterprise. Como APM, aquisição e conversão de leads.": "As CSM, over 650 tech hires, the highest volume in the company's history, and lead of the enterprise squad. As APM, lead acquisition and conversion.",
+ "Promovido de Customer Success para Produto": "Promoted from Customer Success to Product",
+ "ago. 2015 a jun. 2018": "Aug 2015 – Jun 2018",
+ ", Pré-vendas e Inside Sales": ", Sales Development and Inside Sales",
+ "Implantação do processo de pré-vendas, propostas e negociação para gestão de frotas.": "Helped set up the sales development process; proposals and negotiation for fleet management.",
+ "Promovido de pré-vendas para vendas": "Promoted from sales development to sales",
+ "Como eu trabalho": "How I work",
+ "Produto": "Product",
+ "Estratégia, discovery e roadmap": "Strategy, discovery and roadmap",
+ "Pricing e monetização": "Pricing and monetization",
+ "Growth e testes A/B": "Growth and A/B testing",
+ "Dados e IA": "Data and AI",
+ "Prototipação com IA (Figma AI)": "AI prototyping (Figma AI)",
+ "Agentes de IA (Claude, ChatGPT, MCP)": "AI agents (Claude, ChatGPT, MCP)",
+ "Formação": "Education",
+ "Análise e Desenvolvimento de Sistemas, Estácio (em andamento)": "Systems Analysis and Development, Estácio (in progress)",
+ "Inglês B2, espanhol A2": "English B2, Spanish A2",
+ "Vamos conversar sobre o seu produto?": "Let's talk about your product?",
+ "Aberto a vagas de Product Manager, remotas ou híbridas em Florianópolis.": "Open to Product Manager roles, remote or hybrid in Florianópolis.",
+ "Chamar no WhatsApp": "Message on WhatsApp",
+ "Enviar e-mail": "Send an email",
+ "Baixar currículo (PDF)": "Download CV (PDF, Portuguese)",
+ "Esta página foi construída por mim, com IA.": "I built this page myself, with AI."
+};
+  const META = {
+    pt: { title: document.title, desc: document.querySelector('meta[name=description]').content },
+    en: { title: 'Jonathan Sagaz — Product Manager', desc: 'Portfolio of Jonathan Sagaz, Product Manager in B2B SaaS. Growth, monetization, retention and systems built with AI.' }
+  };
+  const nodes = [];
+  (function collect(){
+    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let n;
+    while ((n = w.nextNode())) {
+      if (n.parentElement.closest('script,style,.lang')) continue;
+      const key = n.data.replace(/\s+/g, ' ').trim();
+      if (EN[key]) nodes.push({ n, pt: n.data, en: n.data.replace(n.data.trim(), EN[key]) });
+    }
+  })();
+  function setLang(lang, fromUser){
+    nodes.forEach(o => { o.n.data = lang === 'en' ? o.en : o.pt; });
+    document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+    document.title = META[lang].title;
+    document.querySelector('meta[name=description]').content = META[lang].desc;
+    document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+    try { localStorage.setItem('lang', lang); } catch (e) {}
+    if (fromUser) track('idioma_trocado', { idioma: lang });
+  }
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang, true)));
+  (function initLang(){
+    let lang = new URLSearchParams(location.search).get('lang');
+    if (!lang) { try { lang = localStorage.getItem('lang'); } catch (e) {} }
+    if (!lang) lang = (navigator.language || 'pt').toLowerCase().startsWith('pt') ? 'pt' : 'en';
+    if (lang === 'en') setLang('en', false);
+  })();
+</script>
+</body>
+</html>
